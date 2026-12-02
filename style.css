@@ -219,7 +219,7 @@ span {
 
 /* Mots affiches */
 .typing-text span::before {
-    content: "software Developer";
+    content: "Application Designer";
     color: #32bef0;
     animation: words 20s infinite;
 }
@@ -246,19 +246,19 @@ span {
 /* Animation des mots */
 @keyframes words {
     0%, 20% {
-        content: "Web Developer";
+        content: "Application Designer";
     }
     21%, 40% {
-        content: "Developer";
+        content: "Full-Stack Developer";
     }
     41%, 60% {
-        content: "Web Designer";
+        content: "Composer";
     }
     61%, 80% {
-        content: "Youtuber";
+        content: "Creator";
     }
     81%, 100% {
-        content: "Script Writer";
+        content: "Problem Solver";
     }
 }
 
